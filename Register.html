@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Register - MooVault</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url("images/milk1.avif");
+      background-size: contain;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background: #fff;
+      padding: 28px;
+      border-radius: 10px;
+      width: 400px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, .08);
+    }
+
+    label {
+      font-weight: 600;
+      display: block;
+      margin-top: 8px;
+      margin-bottom: 6px;
+    }
+
+    input,
+    select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      box-sizing: border-box;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #26c914;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      opacity: .95;
+    }
+
+    .small {
+      text-align: center;
+      margin-top: 12px;
+    }
+
+    a {
+      color: #0da60a;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h2 style="text-align:center;margin-top:0">Register</h2>
+
+    <!-- form posts to register.php -->
+    <form method="post" action="register.php" id="registerForm" novalidate>
+      <label for="username">Username</label>
+      <input id="username" name="username" type="text" required minlength="3" />
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required />
+
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" required minlength="6" />
+
+      <label for="confirm_password">Confirm Password</label>
+      <input id="confirm_password" name="confirm_password" type="password" required minlength="6" />
+
+      <label for="role">Select Role</label>
+      <select id="role" name="role">
+        <option value="customer">User</option>
+        <option value="admin">Admin</option>
+      </select>
+
+      <button type="submit">Register</button>
+    </form>
+
+    <div class="small">
+      Already have an account? <a href="login.html">Login</a>
+    </div>
+  </div>
+
+  <script>
+    // Small client-side confirm password check
+    document.getElementById('registerForm').addEventListener('submit', function (e) {
+      const p = document.getElementById('password').value;
+      const c = document.getElementById('confirm_password').value;
+      if (p !== c) {
+        e.preventDefault();
+        alert('Passwords do not match.');
+      }
+    });
+  </script>
+</body>
+
+</html>

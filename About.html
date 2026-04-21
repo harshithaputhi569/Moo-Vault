@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - My Milk Farm</title>
+  <script src="https://kit.fontawesome.com/6244267947.js" crossorigin="anonymous"></script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Merriweather:wght@300;400;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-image: url("images/about.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      min-height: 100vh;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* About Us Section */
+    .about-us {
+      width: 100%;
+      min-height: 80vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 60px 20px;
+
+    }
+
+    .container {
+      max-width: 900px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    /* Glassmorphism Card */
+    .card {
+      background: rgba(255, 255, 255, 0.85);
+      /* Slightly more transparent */
+      backdrop-filter: blur(12px);
+      /* Stronger blur */
+      -webkit-backdrop-filter: blur(12px);
+      border-radius: 20px;
+      /* Modern radius */
+      padding: 60px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.6);
+    }
+
+    .card h1 {
+      font-family: 'Merriweather', serif;
+      font-size: 3em;
+      color: #1753a5;
+      /* Nature Green */
+      margin-bottom: 30px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .card p {
+      font-size: 1.1em;
+      color: #444;
+      margin-bottom: 20px;
+    }
+
+    .card h2 {
+      font-family: 'Merriweather', serif;
+      font-size: 2em;
+      color: #1753a5;
+      margin-top: 40px;
+      margin-bottom: 20px;
+      position: relative;
+      display: inline-block;
+    }
+
+    /* Decorative underline for h2 */
+    .card h2::after {
+      content: '';
+      display: block;
+      width: 60%;
+      height: 4px;
+      background: #1753a5;
+      margin: 8px auto 0;
+      border-radius: 2px;
+    }
+
+    /* Contact Us section */
+    .contact-us {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 60px 20px;
+      text-align: center;
+      box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.05);
+    }
+
+    .contact-us h2 {
+      font-family: 'Merriweather', serif;
+      color: #1753a5;
+      font-size: 2.2em;
+      margin-bottom: 30px;
+    }
+
+    .contact-us p {
+      color: #555;
+      margin: 10px 0;
+      font-weight: 500;
+      font-size: 1.1em;
+    }
+
+    footer {
+      background: #1753a5;
+      /* Darker green footer */
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    footer p {
+      margin: 0;
+      font-size: 0.9em;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- About Us -->
+  <section id="about-us" class="about-us">
+    <div class="container">
+      <div class="card">
+        <h1>About Us</h1>
+        <p>Welcome to MooVault, where our passion for nature and dedication to delivering the purest dairy
+          products come together. Established in 2025, we are a family-owned and operated farm committed to
+          providing you with the freshest and most delicious milk.</p>
+
+        <h2>Our Story</h2>
+        <p>Our journey began with a simple dream - to create a place where people could experience the true
+          taste of nature through farm-fresh milk.</p>
+        <p>Over the years, our farm has grown, and so has our commitment to quality and sustainability.</p>
+
+        <h2>Our Promise</h2>
+        <p>At MooVault, we stand by our promise to deliver milk that is as close to nature as possible.</p>
+
+        <h2>Community and Sustainability</h2>
+        <p>We are dedicated to sustainable farming practices that protect our environment.</p>
+
+        <h2>Join Us in the Journey</h2>
+        <p>Thank you for choosing MooVault. Together, let's cherish the joy of savoring the purest taste of
+          nature.</p>
+
+        <p>Your satisfaction is our pride and joy.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Us -->
+  <section class="contact-us">
+    <div class="container">
+      <h2>Contact Us:</h2>
+      <p>Email: harshithaputhi@gmail.com</p>
+      <p>Phone: +9999 9999 9999</p>
+      <p>Address: Srikakulam, Andhra Pradesh</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 My Milk Farm. All rights reserved.</p>
+  </footer>
+
+</body>
+
+</html>

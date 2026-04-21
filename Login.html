@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login - MooVault</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: url("images/milk.webp") no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.92);
+      /* slight transparency */
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      width: 320px;
+    }
+
+    input,
+    select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #0d98ba;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #0b7a96;
+    }
+
+    .small {
+      text-align: center;
+      margin-top: 12px;
+    }
+
+    a {
+      color: #0d98ba;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h2 style="text-align:center;margin-top:0">Login</h2>
+    <form method="post" action="login.php">
+      <select name="role" required>
+        <option value="">-- Select Role --</option>
+        <option value="user">User</option>
+        <option value="admin">Admin</option>
+      </select>
+      <input type="email" name="email" placeholder="Email" required />
+      <input type="password" name="password" placeholder="Password" required />
+      <button type="submit">Login</button>
+    </form>
+    <div class="small">Don't have an account? <a href="register.html">Register</a></div>
+  </div>
+</body>
+
+</html>
